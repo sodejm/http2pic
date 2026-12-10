@@ -1,0 +1,803 @@
+{
+  "$schema": "https://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "lifecycles": [
+      {
+        "phase": "pre-build"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "http2pic",
+      "name": "http2pic",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sodejm/http2pic"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "LICENSE.md and README.md"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:.htaccess",
+          "name": ".htaccess",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a986b3361167591e2cc397077d3ecd74996f17d47c4a074db7dcf28d67ea2974"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:LICENSE.md",
+          "name": "LICENSE.md",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "4214e166446d9cb07591977a99dfbf4d014a6dd5d460968966f52adbbc0b13bc"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:api.php",
+          "name": "api.php",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "865c5fcd8022e6dfa8b0a14ebe95f35a4a1089b886376dc78906b5d44112d10b"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:css/http2pic.css",
+          "name": "css/http2pic.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "fdadcca463b05d34e21e6aaedbaf6f9cb3ee0b6c2371f57ccb3b6b9cc022f8f9"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:http2pic.class.php",
+          "name": "http2pic.class.php",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "6bff0a6524b88726de1f21df2ebf36a4f219626fd3d37f586a5be395c0686055"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:img/failed.jpg",
+          "name": "img/failed.jpg",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a702788d1a3c1772c855356aadd019c42c5cb4b1a256581f861e2e12b2a667ee"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:img/home-bg.jpg",
+          "name": "img/home-bg.jpg",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a3be2c6632b137d6d86361d0acf29c64d65ddc8db04a686dd7c7435125c2b7a1"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:img/hs_logo.png",
+          "name": "img/hs_logo.png",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "22e9ad16a44783d7e1f2a38097f3dc30e03d6c662e84c12af79ad425cce88581"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:img/loading.gif",
+          "name": "img/loading.gif",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e99e0a6fb92097f882b1921df040d71041945e1681abf9031bc22df60fb1d117"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:index.php",
+          "name": "index.php",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "1e7ef54e6f2f0e35571b57c5c7830e51f2a418c384b32af237996fdc807be174"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/http2pic.js",
+          "name": "js/http2pic.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c3792a49e54db512c54a0a21a1617c1296d18a35e218ae6be6ef31a9cf772455"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "apache-mod-rewrite",
+      "name": "Apache HTTP Server mod_rewrite",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "Conditional rewrite directives in .htaccess"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "bootstrap",
+      "name": "Bootstrap",
+      "version": "3.3.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/bootstrap@3.3.4",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "Bootstrap CSS and JavaScript banners"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:css/bootstrap.css",
+          "name": "css/bootstrap.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c942686010e285633d77a24341c43850ccd6162fcc7e8281ae8a70c2921a9af5"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:css/bootstrap.min.css",
+          "name": "css/bootstrap.min.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f04b517ba5d6a0510485689a3e42dac000f51640fd71b986804cba178eae42a5"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/bootstrap.js",
+          "name": "js/bootstrap.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "41af969ee00e8132a0040094db2b1a79a15b4d9b7e2bb485012970fdf7b5c455"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/bootstrap.min.js",
+          "name": "js/bootstrap.min.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "d5fd173d00d9733900834e0e1083de86b532e048b15c0420ba5c2db0623644b8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "clean-blog",
+      "name": "Start Bootstrap Clean Blog",
+      "version": "1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "Clean Blog CSS and JavaScript banners and corresponding LESS sources"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:css/clean-blog.css",
+          "name": "css/clean-blog.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c52226656c56f5ba7dc02f8c3055eaef33b39d1cd698f15c9e42697d5a9533fd"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:css/clean-blog.min.css",
+          "name": "css/clean-blog.min.css",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "3ea5e0038a3b55c45682608f82cfb49c0767ae096c17c152024946c71fa28493"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/clean-blog.js",
+          "name": "js/clean-blog.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "944482d9a3d9f1470c9dcc27ae162089e853c54d149f98acec4e4ec24e2bacc2"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/clean-blog.min.js",
+          "name": "js/clean-blog.min.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "f0c6d0af97189da33b7f3d90be0becb38f9c6789b3e286a955cda85bc4b6b411"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:less/clean-blog.less",
+          "name": "less/clean-blog.less",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "0aac30eee95dc3807cf99f72e056c8aa486dbfc444b1c5b9fd5d6ca0666096b0"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:less/mixins.less",
+          "name": "less/mixins.less",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "0a812b62e6527bcba8bdb2eb1ab3d88712e439ac22b43e9c8be6142d21c4a12d"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:less/variables.less",
+          "name": "less/variables.less",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "ba86134d8ba5980cb2f93ba4b101bff1bf7070b252bb6250dbbe074583beef61"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "coreutils-timeout",
+      "name": "GNU Coreutils timeout",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "README.md documents coreutils and both shell renderer paths use timeout"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "fallback-image",
+      "name": "Default renderer fallback image",
+      "scope": "optional",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://http2pic.haschek.at/img/failed.jpg"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "http2pic.class.php declares https://http2pic.haschek.at/img/failed.jpg"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "font-awesome",
+      "name": "Font Awesome",
+      "version": "4.1.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "index.php declares //maxcdn.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "github-fork-ribbon",
+      "name": "GitHub fork ribbon",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://camo.githubusercontent.com/365986a132ccd6a44c23a9169022c0b5c890c387/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f72696768745f7265645f6161303030302e706e67"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "index.php declares https://camo.githubusercontent.com/365986a132ccd6a44c23a9169022c0b5c890c387/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6769746875622f726962626f6e732f666f726b6d655f72696768745f7265645f6161303030302e706e67"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "glyphicons-halflings",
+      "name": "GLYPHICONS Halflings",
+      "version": "1.009",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "Bootstrap CSS @font-face, font version from the bundled TrueType name table"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:fonts/glyphicons-halflings-regular.eot",
+          "name": "fonts/glyphicons-halflings-regular.eot",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "13634da87d9e23f8c3ed9108ce1724d183a39ad072e73e1b3d8cbf646d2d0407"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:fonts/glyphicons-halflings-regular.svg",
+          "name": "fonts/glyphicons-halflings-regular.svg",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "42f60659d265c1a3c30f9fa42abcbb56bd4a53af4d83d316d6dd7a36903c43e5"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:fonts/glyphicons-halflings-regular.ttf",
+          "name": "fonts/glyphicons-halflings-regular.ttf",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "e395044093757d82afcb138957d06a1ea9361bdcf0b442d06a18a8051af57456"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:fonts/glyphicons-halflings-regular.woff",
+          "name": "fonts/glyphicons-halflings-regular.woff",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "a26394f7ede100ca118eff2eda08596275a9839b959c226e15439557a5a80742"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:fonts/glyphicons-halflings-regular.woff2",
+          "name": "fonts/glyphicons-halflings-regular.woff2",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "fe185d11a49676890d47bb783312a0cda5a44c4039214094e7957b4c040ef11c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "google-fonts-lora",
+      "name": "Lora via Google Fonts",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "index.php declares //fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "google-fonts-open-sans",
+      "name": "Open Sans via Google Fonts",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "index.php declares //fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "html5shiv",
+      "name": "html5shiv",
+      "version": "3.7.0",
+      "scope": "optional",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "index.php declares //oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jqbootstrapvalidation",
+      "name": "jqBootstrapValidation",
+      "version": "1.3.6",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "Embedded plugin banner in js/clean-blog.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "jquery",
+      "name": "jQuery",
+      "version": "2.1.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/jquery@2.1.1",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "js/jquery.js and js/jquery.min.js banners"
+        }
+      ],
+      "components": [
+        {
+          "type": "file",
+          "bom-ref": "file:js/jquery.js",
+          "name": "js/jquery.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "140ff438eaaede046f1ceba27579d16dc980595709391873fa9bf74d7dbe53ac"
+            }
+          ]
+        },
+        {
+          "type": "file",
+          "bom-ref": "file:js/jquery.min.js",
+          "name": "js/jquery.min.js",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "c0d4098bc8b34c6f87a3d7723988ae81214a53a0bb4a1d4d36a67640f98ed079"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "libcurl",
+      "name": "libcurl",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://curl.se/libcurl/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "Required by PHP cURL"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "normalize.css",
+      "name": "normalize.css",
+      "version": "3.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/normalize.css@3.0.2",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "Embedded in both Bootstrap CSS files"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "phantomjs",
+      "name": "PhantomJS",
+      "scope": "optional",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "README.md and the alternative renderer in http2pic.class.php"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "php",
+      "name": "PHP",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "index.php, api.php, and http2pic.class.php"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "php-curl",
+      "name": "PHP cURL extension",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.php.net/manual/en/book.curl.php"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "curl_init and related calls in http2pic.class.php"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "php-gd",
+      "name": "PHP GD extension",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.php.net/manual/en/book.image.php"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "imagecreatefromjpeg, imagecreatefrompng and resize calls in http2pic.class.php"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "respond.js",
+      "name": "Respond.js",
+      "version": "1.4.2",
+      "scope": "optional",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "index.php declares //oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "sizzle",
+      "name": "Sizzle",
+      "version": "1.10.19",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "Embedded engine banner in js/jquery.js"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "wkhtmltox",
+      "name": "wkhtmltox (wkhtmltoimage)",
+      "properties": [
+        {
+          "name": "http2pic:source-evidence",
+          "value": "README.md and the default renderer in http2pic.class.php"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "bootstrap",
+      "dependsOn": [
+        "glyphicons-halflings",
+        "jquery",
+        "normalize.css"
+      ]
+    },
+    {
+      "ref": "clean-blog",
+      "dependsOn": [
+        "bootstrap",
+        "jqbootstrapvalidation",
+        "jquery"
+      ]
+    },
+    {
+      "ref": "http2pic",
+      "dependsOn": [
+        "apache-mod-rewrite",
+        "bootstrap",
+        "clean-blog",
+        "coreutils-timeout",
+        "fallback-image",
+        "font-awesome",
+        "github-fork-ribbon",
+        "google-fonts-lora",
+        "google-fonts-open-sans",
+        "html5shiv",
+        "jquery",
+        "phantomjs",
+        "php",
+        "php-curl",
+        "php-gd",
+        "respond.js",
+        "wkhtmltox"
+      ]
+    },
+    {
+      "ref": "jqbootstrapvalidation",
+      "dependsOn": [
+        "jquery"
+      ]
+    },
+    {
+      "ref": "jquery",
+      "dependsOn": [
+        "sizzle"
+      ]
+    },
+    {
+      "ref": "php-curl",
+      "dependsOn": [
+        "libcurl",
+        "php"
+      ]
+    },
+    {
+      "ref": "php-gd",
+      "dependsOn": [
+        "php"
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete",
+      "assemblies": [
+        "http2pic"
+      ]
+    }
+  ]
+}

@@ -59,6 +59,20 @@ The requested page will render as image (not provide a link). So you can use the
 ?>
 ```
 
+## Software bill of materials
+
+[sbom.cdx.json](sbom.cdx.json) records the browser libraries and assets shipped with this source tree, the PHP and screenshot renderer dependencies declared in source, and references to resources loaded from external URLs. Installed versions vary by host, and external providers control the content served from those URLs. The inventory excludes dependencies bundled inside installed renderer binaries and resources served by websites chosen for rendering.
+
+When adding, changing, or removing a shipped file, review the component, version, and dependency links in `tools/sbom-inventory.json`. Stage additions and removals so Git can see them. Update the inventory's file list and record the SHA-256 digest of each reviewed file that changed. The generator reports the current digest for a mismatched file. Then regenerate and verify the SBOM from the repository root.
+
+```sh
+python3 tools/generate_sbom.py
+python3 tools/generate_sbom.py --check
+python3 tests/test_sbom.py
+```
+
+The CycloneDX SBOM freshness job runs the check and tests offline. The runtime inventory excludes CI configuration, inventory tooling, and this README.
+
 ---
 
 This is a [HASCHEK SOLUTIONS](https://haschek.solutions) project

@@ -1,0 +1,21 @@
+name: CycloneDX SBOM
+
+on:
+  pull_request:
+    branches: [master]
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  freshness:
+    name: CycloneDX SBOM freshness
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: python3 tools/generate_sbom.py --check
+      - run: python3 tests/test_sbom.py
